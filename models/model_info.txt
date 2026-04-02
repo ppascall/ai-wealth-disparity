@@ -1,0 +1,10 @@
+type: Gradient Boosting Regressor
+feature: host_gdp_per_capita
+target: perception_percentage
+target_range: 0-100%
+test_r2_score: 0.06906304810164621
+test_mae: 22.604041504083824
+test_rmse: 28.42864029855321
+n_train_samples: 414302
+n_test_samples: 103576
+model_date: 2026-03-23 11:35:31
